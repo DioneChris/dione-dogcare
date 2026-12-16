@@ -218,6 +218,8 @@ footer { background: var(--dark); padding: 56px 28px 40px; border-top: 1px solid
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
 }
 .footer-copy { font-size: 10px; letter-spacing: 0.1em; color: rgba(247,243,236,0.25); }
+.footer-privacy { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; color: rgba(247,243,236,0.7); text-decoration: none; }
+.footer-privacy:hover { color: var(--cream); }
 
 /* ── MOBILE ── */
 @media (max-width: 767px) {
@@ -393,6 +395,7 @@ function App() {
         </div>
         <div className="footer-bottom">
           <span className="footer-copy">© 2026 DIONE DOG CARE. All rights reserved.</span>
+          <a href="privacy.html" className="footer-privacy">개인정보 처리방침</a>
         </div>
       </footer>
     </>
